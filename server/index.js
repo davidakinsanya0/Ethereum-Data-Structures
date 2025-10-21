@@ -1,7 +1,7 @@
 const express = require('express');
 const verifyProof = require('../utils/verifyProof');
 const niceList = require('../utils/niceList');
-const merkleTree = require('../utils/MerkleTree');
+const MerkleTree = require('../utils/MerkleTree');
 
 const port = 1225;
 
